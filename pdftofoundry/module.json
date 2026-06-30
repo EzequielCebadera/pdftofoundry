@@ -2,7 +2,7 @@
     "id": "pdftofoundry",
     "title": "PDF to Foundry Importer",
     "description": "",
-    "version": "5.1.0",
+    "version": "5.1.0-v14-local.5",
     "authors": [
         {
             "name": "fryguy",
@@ -23,8 +23,8 @@
     },
     "compatibility": {
         "minimum": "13",
-        "verified": "13.351",
-        "maximum": "13"
+        "verified": "14",
+        "maximum": "14.999"
     },
     "relationships": {
         "systems": [
@@ -33,7 +33,7 @@
                 "type": "system",
                 "compatibility": {
                     "minimum": "7.7.4",
-                    "verified": "7.7.4"
+                    "verified": "8.2.0"
                 }
             }
         ]
@@ -47,6 +47,6 @@
     "url": "https://github.com/fryguy1013/pdftofoundry/",
     "bugs": "https://github.com/fryguy1013/pdftofoundry/issues",
     "changelog": "https://github.com/fryguy1013/pdftofoundry/blob/release/CHANGELOG.md",
-    "manifest": "https://github.com/fryguy1013/pdftofoundry/releases/latest/download/module.json",
-    "download": "https://github.com/fryguy1013/pdftofoundry/releases/latest/download/pdftofoundry.zip"
+    "manifest": "",
+    "download": ""
 }
