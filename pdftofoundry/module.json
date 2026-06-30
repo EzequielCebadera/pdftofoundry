@@ -44,9 +44,9 @@
     "packs": [],
     "languages": [],
     "socket": true,
-    "url": "https://github.com/fryguy1013/pdftofoundry/",
-    "bugs": "https://github.com/fryguy1013/pdftofoundry/issues",
-    "changelog": "https://github.com/fryguy1013/pdftofoundry/blob/release/CHANGELOG.md",
-    "manifest": "",
-    "download": ""
+    "url": "https://github.com/EzequielCebadera/pdftofoundry/",
+    "bugs": "https://github.com/EzequielCebadera/pdftofoundry/issues",
+    "changelog": "https://github.com/EzequielCebadera/pdftofoundry/blob/release/CHANGELOG.md",
+    "manifest": "https://github.com/EzequielCebadera/pdftofoundry/releases/latest/download/module.json",
+    "download": "https://github.com/EzequielCebadera/pdftofoundry/releases/latest/download/pdftofoundry.zip"
 }
