@@ -2,7 +2,7 @@
     "id": "pdftofoundry",
     "title": "PDF to Foundry Importer",
     "description": "",
-    "version": "5.1.0-v14-local.5",
+    "version": "5.1.0-v14-local.6",
     "authors": [
         {
             "name": "fryguy",
@@ -22,9 +22,9 @@
         }
     },
     "compatibility": {
-        "minimum": "13",
-        "verified": "14",
-        "maximum": "14.999"
+        "minimum": "14.361",
+        "verified": "14.367",
+        "maximum": "14"
     },
     "relationships": {
         "systems": [
@@ -32,8 +32,9 @@
                 "id": "pf2e",
                 "type": "system",
                 "compatibility": {
-                    "minimum": "7.7.4",
-                    "verified": "8.2.0"
+                    "minimum": "8.2.0",
+                    "verified": "8.5.0",
+                    "maximum": "8.5.0"
                 }
             }
         ]

@@ -9,6 +9,8 @@ To use, follow the following steps:
 
   https://github.com/EzequielCebadera/pdftofoundry/releases/latest/download/module.json
 
+  This fork supports Foundry VTT 14.361 through 14.367 and Pathfinder 2E 8.2.0 through 8.5.0.
+
 * In your world, go to the settings tab, under module settings find the PDF to
   Foundry module and enable it by clicking the checkbox.
 * Go to the settings tab, and click the "Import PDF" button.
